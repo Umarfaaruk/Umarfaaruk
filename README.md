@@ -1,159 +1,62 @@
-<!-- ====================== BANNER ====================== -->
 <p align="center">
-  <a href="https://github.com/Umarfaaruk">
-    <img src="https://capsule-render.vercel.app/api?type=waving&color=0:6c63ff,100:34d9b3&height=200&section=header&text=Mahmmed%20Umar%20Faaruk&fontSize=42&fontColor=ffffff&fontAlignY=35&desc=AI%20Developer%20%7C%20Freelancer%20%7C%20Hyderabad,%20India&descAlignY=58&descSize=18" alt="banner"/>
-  </a>
-</p>
-
-<!-- ====================== TYPING SUBTITLE ====================== -->
-<p align="center">
-  <a href="https://github.com/Umarfaaruk">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1000&color=34D9B3&center=true&vCenter=true&width=600&lines=Deep+Learning+Engineer;NLP+%26+LLM+Developer;Computer+Vision+Specialist;Freelance+Web+Developer" alt="Typing SVG"/>
-  </a>
-</p>
-
-<!-- ====================== SOCIAL BADGES ====================== -->
-<p align="center">
-  <a href="https://www.linkedin.com/in/mahmmed-umar-faaruk/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-  </a>
-  <a href="https://github.com/Umarfaaruk" target="_blank">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-  </a>
-  <a href="mailto:umarfaaruk154246@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
-  </a>
-  <img src="https://komarev.com/ghpvc/?username=Umarfaaruk&label=Profile%20Views&color=6c63ff&style=for-the-badge" alt="Profile Views"/>
-</p>
-
-<br/>
-
-<!-- ====================== ABOUT ====================== -->
-## <img src="https://media.giphy.com/media/WUlplcMpOCEmTGBtBW/giphy.gif" width="28"> &nbsp;About Me
-
-> Building intelligent systems end-to-end — from research-grade models to production deployment.
-
-<img align="right" width="38%" src="https://github-readme-stats.vercel.app/api?username=Umarfaaruk&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&title_color=6c63ff&icon_color=34d9b3" alt="GitHub Stats"/>
-
-- 🤖 &nbsp;**AI Developer** specializing in **Deep Learning, NLP, LLMs & Computer Vision**
-- 🇮🇳 &nbsp;Contributed to **India's first Telugu LLM** — *Swecha × IIIT Hyderabad × Meta*
-- 🔬 &nbsp;Published research on **deep learning for fire & smoke detection** — *AI Healthcare* book (In Press, 2025)
-- 🎓 &nbsp;**B.Tech (AIML)** — Sreyas Institute of Engineering & Technology
-- 💼 &nbsp;**Freelancer** — I craft **static & dynamic websites** tailored to your needs
-- 🌱 &nbsp;Exploring **Generative AI, Agentic Systems & MLOps**
-- 📫 &nbsp;Reach me at **umarfaaruk154246@gmail.com**
-
-<br clear="both"/>
-
----
-
-<!-- ====================== TECH STACK ====================== -->
-## 🧰 &nbsp;Tech Stack
-
-<table>
-  <tr>
-    <td align="center"><strong>Languages</strong></td>
-    <td>
-      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
-      <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black"/>
-      <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white"/>
-      <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white"/>
-      <img src="https://img.shields.io/badge/SQL-4169E1?style=flat-square&logo=postgresql&logoColor=white"/>
-    </td>
-  </tr>
-  <tr>
-    <td align="center"><strong>AI / ML / DL</strong></td>
-    <td>
-      <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white"/>
-      <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white"/>
-      <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white"/>
-      <img src="https://img.shields.io/badge/YOLOv11-111111?style=flat-square&logo=yolo&logoColor=00FFFF"/>
-      <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white"/>
-      <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white"/>
-      <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white"/>
-    </td>
-  </tr>
-  <tr>
-    <td align="center"><strong>Web & Backend</strong></td>
-    <td>
-      <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white"/>
-      <img src="https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white"/>
-      <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white"/>
-      <img src="https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white"/>
-    </td>
-  </tr>
-  <tr>
-    <td align="center"><strong>Cloud & Tools</strong></td>
-    <td>
-      <img src="https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white"/>
-      <img src="https://img.shields.io/badge/Render-46E3B7?style=flat-square&logo=render&logoColor=black"/>
-      <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white"/>
-      <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white"/>
-    </td>
-  </tr>
-</table>
-
----
-
-<!-- ====================== PROJECTS ====================== -->
-## 🚀 &nbsp;Featured Projects
-
-| Project | Description | Highlights | Tech |
-| :------ | :---------- | :--------- | :--- |
-| 🔥 [**Fire & Smoke Detection**](https://github.com/Umarfaaruk/Fire-and-Smoke-detection) | Real-time YOLOv11 detection with Twilio SMS alerts. Published research. | `93.5% acc` · `60 FPS` | PyTorch · YOLOv11 · OpenCV |
-| 🛡️ [**Adaptive AI-SIEM**](https://github.com/Umarfaaruk/Adaptive-AI-SIEM-for-Cyber-Threats) | Federated Learning + Blockchain SIEM for IoT cyber-threat detection. | `99% acc` · `0.01 FPR` | Federated Learning · CNN · LSTM |
-| 🎨 [**Craft Connect**](https://craft-connect.streamlit.app) | Cloud platform documenting Indian handicrafts with offline-sync for rural artisans. | `Live` | FastAPI · Supabase · AWS |
-| 🎵 [**Tune Buddy**](https://tune-buddy.streamlit.app) | AI chatbot recommending music based on your emotional state. | `Live` | Dify.ai · Streamlit · LLM |
-| ♟️ [**Chess Buddy**](https://chess-buddy.streamlit.app) | Web chess app with a Grandmaster-level Stockfish AI opponent. | `Live` | Python · Stockfish · Game AI |
-
----
-
-<!-- ====================== FREELANCE ====================== -->
-## 💼 &nbsp;Freelance & Web Development
-
-<table>
-  <tr>
-    <td align="center" width="33%">
-      <h3>🌐 Static Websites</h3>
-      Fast, responsive landing pages, portfolios & business sites built to your design.
-    </td>
-    <td align="center" width="33%">
-      <h3>⚙️ Dynamic Web Apps</h3>
-      Full-stack applications with databases, authentication & REST APIs.
-    </td>
-    <td align="center" width="33%">
-      <h3>🤖 AI Integrations</h3>
-      Chatbots, ML models & smart features embedded directly into your product.
-    </td>
-  </tr>
-</table>
-
-<p align="center">
-  <em>Available for freelance projects — let's build something intelligent together.</em><br/>
-  <a href="mailto:umarfaaruk154246@gmail.com">
-    <img src="https://img.shields.io/badge/Hire%20Me-6c63ff?style=for-the-badge&logo=minutemailer&logoColor=white" alt="Hire Me"/>
-  </a>
-</p>
-
----
-
-<!-- ====================== STATS ====================== -->
-## 📊 &nbsp;GitHub Analytics
-
-<p align="center">
-  <img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=Umarfaaruk&theme=tokyonight&hide_border=true&stroke=6c63ff&ring=34d9b3&fire=34d9b3&currStreakLabel=6c63ff" alt="GitHub Streak"/>
-  <img width="38%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Umarfaaruk&layout=compact&theme=tokyonight&hide_border=true&title_color=6c63ff" alt="Top Languages"/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
+  <img src="assets/banner-light.svg" width="100%" alt="Mahmmed Umar Faaruk. AI/ML engineer and full-stack web developer, Hyderabad, India.">
+</picture>
 </p>
 
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=Umarfaaruk&theme=tokyonight&no-frame=true&no-bg=true&column=7&margin-w=8" alt="Trophies"/>
+  <a href="https://mahmmed-umar-faaruk.vercel.app"><b>Portfolio</b></a> &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/mahmmed-umar-faaruk-15a04626a/"><b>LinkedIn</b></a> &nbsp;·&nbsp;
+  <a href="mailto:umarfaaruk154246@gmail.com"><b>Email</b></a>
 </p>
 
----
+## About me
 
-<!-- ====================== FOOTER ====================== -->
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:34d9b3,100:6c63ff&height=120&section=footer" alt="footer"/>
-</p>
+I build machine learning systems and the web apps around them, from model training to a deployed product.
 
-<p align="center"><sub>⭐️ From <a href="https://github.com/Umarfaaruk">Umarfaaruk</a> — thanks for visiting!</sub></p>
+- Building [StudyBudieai](https://studybudieai.com), an AI study platform for JEE, NEET and GATE students
+- Contributed to India's first open-source Telugu LLM as an AI Developer Intern at Viswam AI (Swecha, IIIT Hyderabad and Meta)
+- Wrote *Employing Deep Learning Paradigms for Fire and Smoke Detection*, accepted for the *AI Health Care* book (in press)
+- B.Tech in Computer Science and Engineering (AI and ML), Sreyas Institute of Engineering and Technology, 2025
+- Open to AI/ML engineering roles and freelance web and AI projects
+
+## Featured projects
+
+### Web products
+
+| Project | What it does | Built with |
+| :-- | :-- | :-- |
+| **StudyBudieai**<br>[Live](https://studybudieai.com) · [Code](https://github.com/Umarfaaruk/StudyBuddy-AI) | Finds a student's weak chapters, builds a study plan around the exam date, and answers doubts with an AI tutor | React, TypeScript, Supabase, Groq |
+| **Jobly**<br>[Live](https://jobly-pearl.vercel.app) · [Code](https://github.com/Umarfaaruk/ResuMatch) | Rewrites a resume to be ATS-safe, ranks live job matches, and tracks applications | Next.js, TypeScript, Supabase, Groq |
+| **Café Spice**<br>[Live](https://qr-table-ordering-system.vercel.app) · [Code](https://github.com/Umarfaaruk/-QR-Table-Ordering-System) | Lets diners scan a table QR code and order, with orders appearing live on the kitchen screen | React, TypeScript, Firebase |
+| **Storefront**<br>[Code](https://github.com/Umarfaaruk/Storefront) | Single-vendor online store with payments, order history and an admin dashboard | Next.js, Supabase, Razorpay |
+
+### AI and machine learning
+
+| Project | What it does | Built with |
+| :-- | :-- | :-- |
+| **Fire and Smoke Detection**<br>[Code](https://github.com/Umarfaaruk/Fire-and-Smoke-detection) | Detects fire and smoke in video and sends SMS alerts. 93.5% mAP at 60 FPS | YOLOv11, OpenCV, Twilio |
+| **Adaptive AI-SIEM**<br>[Code](https://github.com/Umarfaaruk/Adaptive-AI-SIEM-for-Cyber-Threats) | Classifies security logs as benign, anomaly or attack, with simulated federated training. 99% accuracy at a 0.01 false-positive rate | TensorFlow, CNN + LSTM, Django |
+| **Craft Connect**<br>[Live](https://craft-connect.streamlit.app) · [Code](https://github.com/Umarfaaruk/craft-connect) | Documents traditional Indian crafts with photo and video uploads, made with Swecha | FastAPI, Streamlit |
+| **Tune Buddy**<br>[Live](https://tune-buddy.streamlit.app) · [Code](https://github.com/Umarfaaruk/Tune-Buddy-app) | Recommends Telugu songs by mood and writes original lyrics | Dify.ai, Streamlit, Firestore |
+| **Chess Buddy**<br>[Live](https://chess-buddy.streamlit.app) · [Code](https://github.com/Umarfaaruk/chess-buddy) | Play chess in the browser against Stockfish | Python, Streamlit, Stockfish |
+
+The Streamlit demos sleep when idle. If you see a sleep screen, click the wake button and give it a minute.
+
+## Tech stack
+
+| Area | Tools |
+| :-- | :-- |
+| **Languages** | Python, TypeScript, JavaScript, SQL, HTML, CSS |
+| **Machine learning** | PyTorch, TensorFlow, scikit-learn, OpenCV, YOLO, NumPy, Pandas |
+| **LLMs** | LangChain, Groq, Dify.ai |
+| **Web and backend** | React, Next.js, Tailwind CSS, FastAPI, Django, Streamlit |
+| **Data and cloud** | PostgreSQL, Supabase, Firebase, AWS, Vercel, Render |
+| **Tools** | Git, GitHub Actions |
+
+## Work with me
+
+I take on business websites, full-stack web apps with logins, databases and payments, and AI features such as chatbots and custom models. Client work is on my [portfolio](https://mahmmed-umar-faaruk.vercel.app).
+
+Tell me what you are building: **[umarfaaruk154246@gmail.com](mailto:umarfaaruk154246@gmail.com)**
