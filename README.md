@@ -25,7 +25,7 @@ I build machine learning systems and the web apps around them, from model traini
 
 <table>
   <tr>
-    <td width="50%" align="center"><a href="https://jobly-pearl.vercel.app"><img src="assets/projects/jobly.jpg" alt="Jobly dashboard with resume status and application tracker"></a><br><a href="https://jobly-pearl.vercel.app"><b>Jobly</b></a></td>
+    <td width="50%" align="center"><a href="https://jobly-pearl.vercel.app/demo"><img src="assets/projects/jobly.jpg" alt="Jobly dashboard with resume status and application tracker"></a><br><a href="https://jobly-pearl.vercel.app/demo"><b>Jobly</b></a></td>
     <td width="50%" align="center"><a href="https://adaptive-ai-siem.onrender.com"><img src="assets/projects/ai-siem.jpg" alt="AI SIEM live threat monitor classifying log lines"></a><br><a href="https://adaptive-ai-siem.onrender.com"><b>Adaptive AI SIEM</b></a></td>
   </tr>
   <tr>
@@ -43,7 +43,7 @@ I build machine learning systems and the web apps around them, from model traini
 | Project | What it does | Built with |
 | :-- | :-- | :-- |
 | **StudyBudieai**<br>[Live](https://studybudieai.com) · [Code](https://github.com/Umarfaaruk/StudyBuddy-AI) | Finds a student's weak chapters, builds a study plan around the exam date, and answers doubts with an AI tutor | React, TypeScript, Supabase, Groq |
-| **Jobly**<br>[Live](https://jobly-pearl.vercel.app) · [Code](https://github.com/Umarfaaruk/ResuMatch) | Rewrites a resume to be ATS-safe, ranks live job matches, and tracks applications | Next.js, TypeScript, Supabase, Groq |
+| **Jobly**<br>[Live](https://jobly-pearl.vercel.app/demo) · [Code](https://github.com/Umarfaaruk/ResuMatch) | Rewrites a resume to be ATS-safe, ranks live job matches, and tracks applications. The live demo uses sample data and needs no login | Next.js, TypeScript, Supabase, Groq |
 | **Café Spice**<br>[Live](https://qr-table-ordering-system.vercel.app) · [Code](https://github.com/Umarfaaruk/-QR-Table-Ordering-System) | Lets diners scan a table QR code and order, with orders appearing live on the kitchen screen | React, TypeScript, Firebase |
 | **Storefront**<br>[Live](https://storefront-alpha-seven.vercel.app) · [Code](https://github.com/Umarfaaruk/Storefront) | Single-vendor online store with payments, order history and an admin dashboard. The live demo uses sample products and a simulated checkout | Next.js, Supabase, Razorpay |
 
