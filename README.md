@@ -45,7 +45,7 @@ I build machine learning systems and the web apps around them, from model traini
 | **StudyBudieai**<br>[Live](https://studybudieai.com) · [Code](https://github.com/Umarfaaruk/StudyBuddy-AI) | Finds a student's weak chapters, builds a study plan around the exam date, and answers doubts with an AI tutor | React, TypeScript, Supabase, Groq |
 | **Jobly**<br>[Live](https://jobly-pearl.vercel.app) · [Code](https://github.com/Umarfaaruk/ResuMatch) | Rewrites a resume to be ATS-safe, ranks live job matches, and tracks applications | Next.js, TypeScript, Supabase, Groq |
 | **Café Spice**<br>[Live](https://qr-table-ordering-system.vercel.app) · [Code](https://github.com/Umarfaaruk/-QR-Table-Ordering-System) | Lets diners scan a table QR code and order, with orders appearing live on the kitchen screen | React, TypeScript, Firebase |
-| **Storefront**<br>[Code](https://github.com/Umarfaaruk/Storefront) | Single-vendor online store with payments, order history and an admin dashboard | Next.js, Supabase, Razorpay |
+| **Storefront**<br>[Live](https://storefront-alpha-seven.vercel.app) · [Code](https://github.com/Umarfaaruk/Storefront) | Single-vendor online store with payments, order history and an admin dashboard. The live demo uses sample products and a simulated checkout | Next.js, Supabase, Razorpay |
 
 ### AI and machine learning
 
